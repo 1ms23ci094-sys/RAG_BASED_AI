@@ -1,0 +1,6 @@
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time:
+
+[{"title":"Entities, Code tag and more on HTML","number":"13","start":146.16,"end":148.96,"text":" then how will HTML know that this is the code of paragraph tag?"},{"title":"Entities, Code tag and more on HTML","number":"13","start":143.36,"end":146.16,"text":" If we write the code of paragraph tag here,"},{"title":"Inline & Block Elements in HTML","number":"8","start":249.0,"end":250.0,"text":" What is paragraph?"},{"title":"Inline & Block Elements in HTML","number":"8","start":304.0,"end":306.0,"text":" Will the paragraph tag always be blocked?"},{"title":"Entities, Code tag and more on HTML","number":"13","start":78.32,"end":81.28,"text":" this is the code for paragraph."}]
+---------------------------------
+"where is java script paragraph tag has been taught"
+User asked this question related to the video chunks, you have to answer in a human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course

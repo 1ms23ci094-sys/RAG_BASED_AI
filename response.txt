@@ -1,0 +1,7 @@
+Hi there! I'd be happy to help you with your Sigma web development course.
+
+You asked where JavaScript paragraph tag has been taught? Unfortunately, it seems like we haven't covered that topic in any of our videos yet. We did cover HTML entities and code tags in video 13, but we didn't specifically talk about paragraph tags in the context of JavaScript.
+
+However, I can suggest some possible places where you might have missed that information. In video 8, we talked about inline and block elements in HTML, including paragraph tags. So, it's possible that the instructor might have mentioned paragraph tags in that video. You can check around the timestamp of 304 seconds (or 4 minutes and 24 seconds) to see if there was a mention of paragraph tags.
+
+If you're still having trouble finding the information, feel free to ask another question or try searching for it on your own. Remember, our course is designed to guide you through web development concepts one by one, so I'm happy to help you navigate through the material if you get stuck!
